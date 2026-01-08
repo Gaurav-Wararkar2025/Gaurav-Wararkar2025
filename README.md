@@ -1,4 +1,4 @@
-"""<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%">
+<!--<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%">
 
 <h1 align="center">Hello &nbsp;<a href="https://avipatilweb.ml/"><img src="https://raw.githubusercontent.com/avipatilpro/avipatilpro/master/Hi.gif" width="48"></a>, I'm RAFIK SHAH</h1>
 
@@ -105,4 +105,4 @@ I’m a versatile **Computer Engineer & Full-Stack Developer**, specializing in 
 ⭐ From <a href="https://github.com/RAFIKSHA">RAFIKSHA</a> | Let’s innovate together! <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="60px">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">"""
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">-->
